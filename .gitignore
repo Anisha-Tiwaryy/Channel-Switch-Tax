@@ -1,0 +1,6 @@
+__pycache__/
+.pytest_cache/
+data/twcs.csv
+data/*.zip
+data/synthetic_twcs.csv
+outputs_synthetic/
